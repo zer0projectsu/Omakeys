@@ -118,3 +118,9 @@ Full third-party details in [NOTICES.md](NOTICES.md).
 
 Code: [MIT](LICENSE). Bundled word lists keep their own terms, see
 [NOTICES.md](NOTICES.md).
+
+## Support
+
+OmaKeys is free and open source. If it is useful to you, a small tip is appreciated:
+
+- **Bitcoin:** `bc1q8pczcafvtk65elsvuzgxpk48gfszaznw6twa3hj6uptn9528mwasrclsa5`
