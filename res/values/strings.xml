@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmaKeys</string>
+    <string name="subtitle">Terminal-style keyboard with 23 built-in color themes. No internet, no tracking, nothing is logged or sent.</string>
+    <string name="activate_title">\nACTIVATE</string>
+    <string name="activate_body">1. Tap \'Open keyboard settings\' and turn on \'OmaKeys\'.\n2. Then tap \'Choose default keyboard\' and select \'OmaKeys\'.\n(Manually: Settings &gt; System &gt; Keyboard &gt; On-screen keyboard.)</string>
+    <string name="open_keyboard_settings">Open keyboard settings</string>
+    <string name="choose_default_keyboard">Choose default keyboard</string>
+    <string name="settings_title">\nSETTINGS</string>
+    <string name="settings_intro">Suggestions and autocorrect run fully on-device with Dutch and English word lists inside the app. Nothing is sent and there are no permissions. In password, email and URL fields, suggestions and autocorrect turn off automatically and nothing is learned.</string>
+    <string name="pref_suggestions">Word suggestions</string>
+    <string name="pref_autocorrect">Autocorrect on space/punctuation</string>
+    <string name="pref_autocap">Automatic capitalization (sentence start)</string>
+    <string name="pref_hide_on_enter">Hide keyboard after Enter (send)</string>
+    <string name="pref_haptics">Vibration on key press</string>
+    <string name="pref_learn">Learn words (only on this device)</string>
+    <string name="clear_learned">Clear learned words</string>
+    <string name="accents_hint">Long-press a letter for accents (e -&gt; é è ê ë): slide to the accent and release.</string>
+    <string name="on">[on]</string>
+    <string name="off">[off]</string>
+    <string name="keyboard_size">Keyboard size: %1$d%% (applies next time it opens)</string>
+    <string name="corners_label">Corners (applies next time it opens)</string>
+    <string name="corner_sharp">Sharp</string>
+    <string name="corner_soft">Soft</string>
+    <string name="corner_round">Round</string>
+    <string name="space_key">space</string>
+    <string name="language_label">Suggestion/autocorrect language</string>
+    <string name="language_auto">Automatic NL+EN</string>
+    <string name="language_nl">Nederlands</string>
+    <string name="language_en">English</string>
+    <string name="last_crash_title">\nLAST ERROR REPORT</string>
+    <string name="copy_crash">Copy error report</string>
+    <string name="clear_crash">Clear error report</string>
+    <string name="crash_clip_label">OmaKeys error</string>
+    <string name="test_field_title">\nTEST FIELD</string>
+    <string name="test_field_hint">type here to test...</string>
+    <string name="theme_title">\nTHEME (23 built-in color themes)</string>
+    <string name="theme_intro">Pick your theme here; the choice is saved and applies immediately to the keyboard and this screen.</string>
+    <string name="emergency_mode">OmaKeys emergency view - open the app for the error report</string>
+</resources>

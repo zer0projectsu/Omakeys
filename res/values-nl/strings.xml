@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmaKeys</string>
+    <string name="subtitle">Toetsenbord in terminal-stijl met 23 ingebouwde kleurthema\'s. Geen internet, geen tracking, er wordt niets gelogd of verstuurd.</string>
+    <string name="activate_title">\nACTIVEREN</string>
+    <string name="activate_body">1. Tik op \'Toetsenbord-instellingen openen\' en zet \'OmaKeys\' aan.\n2. Tik daarna op \'Kies standaardtoetsenbord\' en selecteer \'OmaKeys\'.\n(Handmatig: Instellingen &gt; Systeem &gt; Toetsenbord &gt; Schermtoetsenbord.)</string>
+    <string name="open_keyboard_settings">Toetsenbord-instellingen openen</string>
+    <string name="choose_default_keyboard">Kies standaardtoetsenbord</string>
+    <string name="settings_title">\nINSTELLINGEN</string>
+    <string name="settings_intro">Suggesties en autocorrect werken volledig lokaal met Nederlandse en Engelse woordenlijsten in de app. Er wordt niets verstuurd en er zijn geen permissies. In wachtwoord-, e-mail- en URL-velden staan suggesties en autocorrect automatisch uit en wordt er niets geleerd.</string>
+    <string name="pref_suggestions">Woordsuggesties</string>
+    <string name="pref_autocorrect">Autocorrect bij spatie/leesteken</string>
+    <string name="pref_autocap">Automatische hoofdletters (zinbegin)</string>
+    <string name="pref_hide_on_enter">Toetsenbord verbergen na enter (versturen)</string>
+    <string name="pref_haptics">Trilling bij aanslag</string>
+    <string name="pref_learn">Woorden leren (alleen op dit toestel)</string>
+    <string name="clear_learned">Geleerde woorden wissen</string>
+    <string name="accents_hint">Lang indrukken op een letter geeft accenten (e -&gt; é è ê ë): schuif naar het accent en laat los.</string>
+    <string name="on">[aan]</string>
+    <string name="off">[uit]</string>
+    <string name="keyboard_size">Toetsenbordgrootte: %1$d%% (geldt bij volgende opening)</string>
+    <string name="corners_label">Hoeken (geldt bij volgende opening)</string>
+    <string name="corner_sharp">Scherp</string>
+    <string name="corner_soft">Zacht</string>
+    <string name="corner_round">Rond</string>
+    <string name="space_key">spatie</string>
+    <string name="language_label">Taal suggesties/autocorrect</string>
+    <string name="language_auto">Automatisch NL+EN</string>
+    <string name="language_nl">Nederlands</string>
+    <string name="language_en">English</string>
+    <string name="last_crash_title">\nLAATSTE FOUTMELDING</string>
+    <string name="copy_crash">Foutmelding kopieren</string>
+    <string name="clear_crash">Foutmelding wissen</string>
+    <string name="crash_clip_label">OmaKeys fout</string>
+    <string name="test_field_title">\nTESTVELD</string>
+    <string name="test_field_hint">typ hier om te testen...</string>
+    <string name="theme_title">\nTHEMA (23 ingebouwde kleurthema\'s)</string>
+    <string name="theme_intro">Kies hier je thema; de keuze wordt bewaard en geldt meteen voor het toetsenbord en dit scherm.</string>
+    <string name="emergency_mode">OmaKeys noodweergave - open de app voor de foutmelding</string>
+</resources>

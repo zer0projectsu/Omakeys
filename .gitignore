@@ -1,0 +1,41 @@
+# Signing keys - NEVER commit these
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+debug.keystore
+keystore.properties
+signing.properties
+
+# Built artifacts
+*.apk
+*.aab
+*.idsig
+*.ap_
+*.dex
+*.class
+
+# Build output
+build/
+build-test/
+out/
+bin/
+gen/
+.gradle/
+local.properties
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local notes and scratch
+notes/
+*.log
