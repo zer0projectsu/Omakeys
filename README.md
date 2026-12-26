@@ -66,6 +66,15 @@ Requires Android 8.0 (API 26) or newer.
 Tip: use [Obtainium](https://github.com/ImranR98/Obtainium) to get automatic
 updates straight from GitHub releases.
 
+Releases are built automatically by GitHub Actions when a version tag
+(`v*`) is pushed; the APK and its SHA-256 checksum are attached to each
+release. Note on signing: CI builds sign with a freshly generated debug
+key, so a CI-built APK has a different signature than a locally signed
+build. Android only installs an update over an existing app when both
+share the same signing key, so switching between a CI APK and a locally
+signed one requires uninstalling first (settings and learned words are
+lost). Stick to one source for updates.
+
 To switch back to your old keyboard: Settings > System > Keyboard >
 On-screen keyboard, and pick your previous one as default.
 
