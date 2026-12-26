@@ -124,4 +124,5 @@ Code: [MIT](LICENSE). Bundled word lists keep their own terms, see
 
 OmaKeys is free and open source. If it is useful to you, a small tip is appreciated:
 
-- **Lightning:** `honestshield72@zeuspay.com`
+-**Lightning:**`honestshield72@zeuspay.com`
+-**Bitcoin:**`bc1qwk64q55mzp7f3lzqf2yrxucevftzvwfy0qhsws`
